@@ -1,0 +1,8 @@
+node_modules/
+.env
+*.log
+
+# Saved case documents default to C:\Complaints (see FILES_ROOT in
+# server/server.js), outside this repo — this entry is just a safety net in
+# case FILES_ROOT ever points back inside the project folder.
+server/data/
